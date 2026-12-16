@@ -1,0 +1,13 @@
+<resources>
+    <!--
+      Кастомная системная тема. Тема светлая (без DayNight): все цвета приложения
+      заданы явно, поэтому в тёмной системной теме текст не должен «пропадать».
+      android:statusBarColor работает на Android < 15; на Android 15+ (edge-to-edge)
+      цвет статус-бара рисует верхняя панель (topBar), см. MainActivity/AuthorActivity.
+    -->
+    <style name="Theme.MovieTracker" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/status_bar</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">@color/window_bg</item>
+    </style>
+</resources>

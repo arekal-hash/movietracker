@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">КиноТрекер</string>
+
+    <!-- Нижняя навигация -->
+    <string name="tab_home">Главная</string>
+    <string name="tab_search">Поиск</string>
+    <string name="tab_rating">Оценка</string>
+    <string name="tab_profile">Профиль</string>
+
+    <!-- Вкладки главного экрана -->
+    <string name="tab_movies">Фильмы</string>
+    <string name="tab_series">Сериалы</string>
+    <string name="tab_anime">Аниме</string>
+    <string name="avg_rating">★ %1$s</string>
+
+    <!-- Поиск -->
+    <string name="search_hint">Введите название...</string>
+    <string name="search_button">Найти</string>
+    <string name="search_empty_query">Введите название для поиска</string>
+    <string name="search_not_found">Ничего не найдено</string>
+    <string name="search_found">Найдено: %1$d</string>
+
+    <!-- Оценка -->
+    <string name="rating_hint">Оценка 1–10</string>
+    <string name="set_rating">Оценить</string>
+    <string name="change_rating">Изменить</string>
+    <string name="rating_saved">Ваша оценка: %1$d</string>
+    <string name="wrong_rating">Введите число от 1 до 10</string>
+    <string name="add_button">+</string>
+    <string name="add_clicked">Добавление (заглушка)</string>
+
+    <!-- Профиль -->
+    <string name="user_name">Артюшенко Екатерина Александровна</string>
+    <string name="watched_count">Просмотрено фильмов: 12</string>
+    <string name="rated_count">Поставлено оценок: 8</string>
+    <string name="avatar_desc">Аватар</string>
+    <string name="cover_desc">Обложка</string>
+
+    <!-- Экран автора -->
+    <string name="btn_author">Об авторе</string>
+    <string name="btn_back">Назад</string>
+    <string name="author_info">Индивидуальный проект на тему «Мобильное приложение для учёта просмотренного контента и рекомендаций» по дисциплине «МДК.01.03. Разработка мобильных приложений». Проект подготовил студент Артюшенко Екатерина Александровна группы 407-ИС-23. Руководитель проекта Кусков Фёдор Витальевич.</string>
+</resources>
